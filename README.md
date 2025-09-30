@@ -21,6 +21,7 @@ Este repositório contém um `docker-compose.yml` que sobe automaticamente um am
 ---
 
 ## ⚙️ Instalação
+Você precisa ter o docker instalado.
 
 1. **Clone o repositório:**
 ```bash
